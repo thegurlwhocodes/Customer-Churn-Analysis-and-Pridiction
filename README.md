@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Churn Analysis & Prediction
 
 ## Objective
@@ -35,3 +36,6 @@ See [reports/business_insights.md](reports/business_insights.md).
 
 ## Screenshots
 Add dashboard images to `screenshots/`.
+=======
+# Customer-Churn-Analysis-and-Pridiction
+>>>>>>> ba2a87b216ae3f18fdec3c9e286d93276d7c76cd
